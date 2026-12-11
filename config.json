@@ -1,0 +1,45 @@
+{
+  "clientId": "1580602608882819189",
+  "appName": "Hermes Agent",
+
+  "images": {
+    "editing": "https://raw.githubusercontent.com/sclzz/hermes-assets/main/editing.gif",
+    "viewing": "https://raw.githubusercontent.com/sclzz/hermes-assets/main/viewing.gif",
+    "thinking": "https://raw.githubusercontent.com/sclzz/hermes-assets/main/thinking.gif",
+    "working": "https://raw.githubusercontent.com/sclzz/hermes-assets/main/editing.gif",
+    "idleWarmup": "https://raw.githubusercontent.com/sclzz/hermes-assets/main/viewing2.gif",
+    "idle": "https://raw.githubusercontent.com/sclzz/hermes-assets/main/sleep.gif"
+  },
+
+  "frames": {
+    "editing": [
+      ["Editing {file}", "a private project · {lang}"],
+      ["Editing {file}", "+{sessionAdded} lines this session · {todayHours} today"]
+    ],
+    "viewing": [
+      ["Viewing {file}", "a private project · {lang}"],
+      ["Working in a private project", "{todayHours} today"]
+    ],
+    "thinking": [
+      ["Agent thinking in a private project", "{model}"],
+      ["Agent thinking in a private project", "+{agentAdded} lines by agent this session"]
+    ],
+    "working": [
+      ["Agent working in a private project", "{tool} · {model}"],
+      ["Agent working in a private project", "+{agentAdded} lines by agent this session"]
+    ],
+    "idle": [
+      ["Idle in a private project", "{todayHours} today"],
+      ["This week", "{weekHours} · {topLang}"],
+      ["Code this week", "+{weekAdded} lines by you · +{weekAgentAdded} by agent"]
+    ]
+  },
+
+  "projects": {},
+  "githubButton": false,
+  "rotateSeconds": 12,
+  "hideAfterIdleMinutes": 0,
+  "sleepAfterIdleSeconds": 45,
+  "staleMinutes": 0,
+  "exitAfterIdleSeconds": 60
+}
